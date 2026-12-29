@@ -4,7 +4,7 @@
   <p><em>Agent 原生设计决策协议 — 一行命令，给 AI Agent 装上一个有理由的设计大脑</em></p>
   <p>
     <img src="https://img.shields.io/badge/version-0.5.1-5E6AD2" alt="版本">
-    <img src="https://img.shields.io/badge/license-Apache%202.0-00D4AA" alt="许可证">
+    <img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-00D4AA" alt="许可证">
     <img src="https://img.shields.io/badge/tests-236%20passed-00E698" alt="测试">
     <img src="https://img.shields.io/badge/brands-115-FF6B9D" alt="品牌">
     <img src="https://img.shields.io/badge/styles-56-00D4AA" alt="风格">
@@ -709,4 +709,4 @@ bwvi benchmark
 
 ## 📄 许可证
 
-Apache-2.0
+PolyForm Noncommercial License 1.0.0（仅限非商业使用；任何商业用途需另行取得作者书面授权）
