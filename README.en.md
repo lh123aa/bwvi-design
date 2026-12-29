@@ -4,7 +4,7 @@
   <p><em>Agent-native design decision protocol — CLI · MCP Server · Multi-backend</em></p>
   <p>
     <img src="https://img.shields.io/badge/version-0.4.1-5E6AD2" alt="version">
-    <img src="https://img.shields.io/badge/license-Apache%202.0-00D4AA" alt="license">
+    <img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-00D4AA" alt="license">
     <img src="https://img.shields.io/badge/tests-230%20passed-00E698" alt="tests">
     <img src="https://img.shields.io/badge/benchmark-13%2F13-00D4AA" alt="benchmark">
     <img src="https://img.shields.io/badge/scores-10%E2%9C%85-FF6B9D" alt="all 5-star">
@@ -356,7 +356,7 @@ src/principles/
 | Learning capability | 5.5/10 (12 nodes, auto-improvement loop) |
 | Benchmark suite | 13/13 passing |
 | Unit tests | 230 passing |
-| License | Apache-2.0 |
+| License | PolyForm Noncommercial 1.0.0 |
 
 ---
 
@@ -373,4 +373,4 @@ src/principles/
 
 ## 📄 License
 
-Apache-2.0
+PolyForm Noncommercial License 1.0.0 (non-commercial use only; any commercial use requires a separate written license from the author)
